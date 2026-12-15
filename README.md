@@ -1,5 +1,8 @@
 # FlipperModulator
 
+![Hardware: CERN-OHL-P-2.0](https://img.shields.io/badge/hardware-CERN--OHL--P--2.0-blue)
+![Firmware: MIT](https://img.shields.io/badge/firmware-MIT-green)
+
 TODO
 
 | Path | Contents |

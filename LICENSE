@@ -1,0 +1,10 @@
+This repository contains work under two licenses, split by directory:
+
+  hardware/   CERN Open Hardware Licence Version 2 - Permissive
+              (SPDX: CERN-OHL-P-2.0), see hardware/LICENSE
+
+  firmware/   MIT License
+              (SPDX: MIT), see firmware/LICENSE
+
+Files outside these directories (README, docs) are covered by the hardware
+license unless stated otherwise.
