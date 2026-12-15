@@ -104,7 +104,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
 		(uuid "1a5b3418-f78d-4b03-94ad-44fd9fa90fa8")
-		(at 77.172333 22.973505)
+		(at 95.314081 44.253032)
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP1"
@@ -208,7 +208,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "328709c3-f9a9-48d3-9086-692678966aef")
-		(at 94.875117 22.96905)
+		(at 113.016865 44.248577)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C2"
@@ -350,7 +350,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
 		(uuid "3ae7a592-66f9-4662-8d22-24d2419a9a69")
-		(at 52.548621 53.293964)
+		(at 70.690369 74.573491)
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP2"
@@ -454,7 +454,7 @@
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "3c431fce-cdb6-4e38-87cd-eb6d6dd09fa9")
-		(at 64.158252 48.720473 90)
+		(at 82.3 70 90)
 		(descr "Through hole straight socket strip, 1x08, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x08 2.54mm single row")
 		(property "Reference" "J3"
@@ -774,7 +774,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
 		(uuid "3dfa88ed-ac61-48a8-befa-25ebc0d6608b")
-		(at 83.021688 30.229093)
+		(at 101.163436 51.50862)
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP3"
@@ -878,7 +878,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5a61c60f-be70-49ff-ad4e-bfc41471a2da")
-		(at 87.335883 30.398859 -90)
+		(at 105.477631 51.678386 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R3"
@@ -1020,7 +1020,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "85d11f90-08a2-4f13-a7b9-9b84c7c5dbe4")
-		(at 84.254591 22.996287)
+		(at 102.396339 44.275814)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C1"
@@ -1162,7 +1162,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "9f71b049-d2c8-4ca7-b89c-43d808a07a26")
-		(at 52.400968 34.45447 90)
+		(at 70.542716 55.733997 90)
 		(descr "Through hole straight pin header, 1x18, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x18 2.54mm single row")
 		(property "Reference" "J1"
@@ -1563,7 +1563,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "9faa0b80-6542-4db3-a4a7-9a7b0faaa3a0")
-		(at 91.38259 30.408328 -90)
+		(at 109.524338 51.687855 -90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R4"
@@ -1705,7 +1705,7 @@
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "ad1d1c7b-e749-40e6-87e3-98df349aa05e")
-		(at 63.07583 18.46507 90)
+		(at 81.217578 39.744597 90)
 		(descr "Through hole straight socket strip, 1x08, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x08 2.54mm single row")
 		(property "Reference" "J2"
@@ -2025,7 +2025,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
 		(uuid "b5c4d675-b537-41e8-90b9-20e1bf14b53d")
-		(at 95.850918 30.261821)
+		(at 113.992666 51.541348)
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP4"
@@ -2129,7 +2129,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ef263993-b0f0-42e2-ba5e-a38f1571a60a")
-		(at 54.886887 26.35728)
+		(at 73.028635 47.636807)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R5"
@@ -2267,6 +2267,56 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(gr_line
+		(start 55 30)
+		(end 70 30)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6d21309d-2c87-4c3f-a67a-ba630849ab41")
+	)
+	(gr_line
+		(start 55 85)
+		(end 55 30)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "ab7068e8-0925-424b-a32a-32e0347d2282")
+	)
+	(gr_line
+		(start 70 30)
+		(end 140 30)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "0a6629b7-a7f8-4058-bb21-330db1803ca3")
+	)
+	(gr_line
+		(start 140 30)
+		(end 140 85)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "aee2a9cb-94d4-486b-a125-4f8649316ba4")
+	)
+	(gr_line
+		(start 140 85)
+		(end 55 85)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "8982dc0d-d398-4137-94f0-de7a7242084b")
 	)
 	(embedded_fonts no)
 )
