@@ -2270,13 +2270,13 @@
 	)
 	(gr_line
 		(start 55 30)
-		(end 70 30)
+		(end 140 30)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Dwgs.User")
-		(uuid "6d21309d-2c87-4c3f-a67a-ba630849ab41")
+		(uuid "0a6629b7-a7f8-4058-bb21-330db1803ca3")
 	)
 	(gr_line
 		(start 55 85)
@@ -2287,16 +2287,6 @@
 		)
 		(layer "Dwgs.User")
 		(uuid "ab7068e8-0925-424b-a32a-32e0347d2282")
-	)
-	(gr_line
-		(start 70 30)
-		(end 140 30)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Dwgs.User")
-		(uuid "0a6629b7-a7f8-4058-bb21-330db1803ca3")
 	)
 	(gr_line
 		(start 140 30)
