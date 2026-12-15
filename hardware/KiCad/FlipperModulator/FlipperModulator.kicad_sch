@@ -1317,7 +1317,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x08"
+		(property "Value" "mikroBUS 1-8"
 			(at 233.68 54.6099 0)
 			(effects
 				(font
@@ -1326,7 +1326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 			(at 231.14 52.07 0)
 			(effects
 				(font
@@ -1344,7 +1344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "mikroBUS socket, left half (pins 1-8)"
 			(at 231.14 52.07 0)
 			(effects
 				(font
@@ -1396,7 +1396,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0de6427a-793f-4690-8a7e-a5459e14caa7")
-		(property "Reference" "R1"
+		(property "Reference" "R3"
 			(at 68.58 44.4499 0)
 			(effects
 				(font
@@ -1405,7 +1405,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10kΩ"
 			(at 68.58 46.9899 0)
 			(effects
 				(font
@@ -1414,7 +1414,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 64.262 45.72 90)
 			(effects
 				(font
@@ -1432,7 +1432,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "I2C SDA pull-up"
 			(at 66.04 45.72 0)
 			(effects
 				(font
@@ -1450,7 +1450,7 @@
 		(instances
 			(project "FlipperModulator"
 				(path "/b895ea93-0b5f-46be-ba03-29fbedd83c39"
-					(reference "R1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -1484,7 +1484,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 127 31.75 0)
 			(effects
 				(font
@@ -1502,7 +1502,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, I2C_SDA"
 			(at 121.92 31.75 0)
 			(effects
 				(font
@@ -1533,7 +1533,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "593d352e-8e09-4e38-ae78-ac84d9f27402")
-		(property "Reference" "R2"
+		(property "Reference" "R4"
 			(at 86.36 45.7199 0)
 			(effects
 				(font
@@ -1542,7 +1542,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10kΩ"
 			(at 86.36 48.2599 0)
 			(effects
 				(font
@@ -1551,7 +1551,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 82.042 46.99 90)
 			(effects
 				(font
@@ -1569,7 +1569,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "I2C SCL pull-up"
 			(at 83.82 46.99 0)
 			(effects
 				(font
@@ -1587,7 +1587,7 @@
 		(instances
 			(project "FlipperModulator"
 				(path "/b895ea93-0b5f-46be-ba03-29fbedd83c39"
-					(reference "R2")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -1612,7 +1612,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 88.9 33.0199 0)
 			(effects
 				(font
@@ -1621,7 +1621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 86.0552 35.56 0)
 			(effects
 				(font
@@ -1639,7 +1639,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "High-frequency decoupling capacitor on 3V3"
 			(at 85.09 31.75 0)
 			(effects
 				(font
@@ -1691,7 +1691,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 110.49 49.53 0)
 			(effects
 				(font
@@ -1709,7 +1709,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, GND"
 			(at 105.41 49.53 0)
 			(effects
 				(font
@@ -1749,7 +1749,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10uF"
 			(at 72.39 33.0199 0)
 			(effects
 				(font
@@ -1758,7 +1758,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 69.5452 35.56 0)
 			(effects
 				(font
@@ -1776,7 +1776,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Bulk decoupling capacitor on 3V3"
 			(at 68.58 31.75 0)
 			(effects
 				(font
@@ -1819,7 +1819,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x18"
+		(property "Value" "Flipper_GPIO"
 			(at 57.15 106.6799 0)
 			(effects
 				(font
@@ -1828,7 +1828,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x18_P2.54mm_Vertical"
 			(at 54.61 104.14 0)
 			(effects
 				(font
@@ -1846,7 +1846,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Flipper Sero GPIO header (18-pin)"
 			(at 54.61 104.14 0)
 			(effects
 				(font
@@ -1937,7 +1937,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x08"
+		(property "Value" "mikroBUS 16-9"
 			(at 233.68 96.5199 0)
 			(effects
 				(font
@@ -1946,7 +1946,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 			(at 231.14 93.98 0)
 			(effects
 				(font
@@ -1964,7 +1964,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "mikroBUS socket, right half (pins 16-9)"
 			(at 231.14 93.98 0)
 			(effects
 				(font
@@ -2034,7 +2034,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 104.14 34.29 0)
 			(effects
 				(font
@@ -2052,7 +2052,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, 3V3"
 			(at 99.06 34.29 0)
 			(effects
 				(font
@@ -2101,7 +2101,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 133.35 46.99 0)
 			(effects
 				(font
@@ -2110,7 +2110,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 133.35 46.99 0)
 			(effects
 				(font
@@ -2119,7 +2119,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, I2C_SCL"
 			(at 128.27 46.99 0)
 			(effects
 				(font
@@ -2150,7 +2150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1534677-fbdc-4fd0-ad25-1db30e1a1405")
-		(property "Reference" "R3"
+		(property "Reference" "R5"
 			(at 96.52 45.7199 0)
 			(effects
 				(font
@@ -2159,7 +2159,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100kΩ"
 			(at 96.52 48.2599 0)
 			(effects
 				(font
@@ -2168,7 +2168,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 92.202 46.99 90)
 			(effects
 				(font
@@ -2186,7 +2186,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "ENA pull-up"
 			(at 93.98 46.99 0)
 			(effects
 				(font
@@ -2204,7 +2204,7 @@
 		(instances
 			(project "FlipperModulator"
 				(path "/b895ea93-0b5f-46be-ba03-29fbedd83c39"
-					(reference "R3")
+					(reference "R5")
 					(unit 1)
 				)
 			)
